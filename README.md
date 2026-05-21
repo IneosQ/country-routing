@@ -52,6 +52,10 @@ curl -i http://localhost:8080/routing/CZE/USA
 
 Returns `HTTP 400` with an empty body. This covers island nations, countries on different landmasses, and unknown country codes.
 
+## Notes
+
+GitHub serves `countries.json` with `Content-Type: text/plain` rather than `application/json`. The `RestTemplate` bean is configured to accept both media types so the startup graph load succeeds.
+
 ## Tests
 
 ```bash
